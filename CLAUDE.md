@@ -80,7 +80,7 @@ _Заполнить, когда появятся:_
 
 - `.github/workflows/claude.yml` — бот Claude (`anthropics/claude-code-action`)
   отвечает на упоминания `@claude` в комментариях к Issues и PR, а также в ревью.
-  Нужен секрет репозитория `ANTHROPIC_API_KEY`.
+  Нужен секрет репозитория `CLAUDE_CODE_OAUTH_TOKEN`.
 
 ## Документация
 
